@@ -498,7 +498,7 @@ def status(oid, status):
     conn.commit()
     conn.close()
     return redirect("/admin")
-
+setup_products()
 if __name__ == "__main__":
     setup_products()
     print("GREENMANURE - http://127.0.0.1:5000")
